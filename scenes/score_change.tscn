@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://bsxe7t7id1xmo"]
+
+[ext_resource type="FontFile" uid="uid://dvhypodjwhdr5" path="res://Assets/Minecraft.ttf" id="1_vdtqe"]
+
+[node name="ScoreChange" type="Control" unique_id=1945602897]
+layout_mode = 3
+anchors_preset = 0
+
+[node name="text" type="Label" parent="." unique_id=1708041090]
+layout_mode = 0
+offset_right = 67.0
+offset_bottom = 16.0
+scale = Vector2(1.865, 1.865)
+theme_override_fonts/font = ExtResource("1_vdtqe")
+text = "Coins: 10"
+horizontal_alignment = 1
+vertical_alignment = 1

@@ -1,0 +1,286 @@
+[gd_scene format=3 uid="uid://bbv6cfr5pjboh"]
+
+[ext_resource type="Script" uid="uid://byjap7qlsy12u" path="res://scripts/level.gd" id="1_c31k3"]
+[ext_resource type="FontFile" uid="uid://dvhypodjwhdr5" path="res://Assets/Minecraft.ttf" id="2_qifjx"]
+[ext_resource type="Texture2D" uid="uid://cqow3vhrg5xd4" path="res://Assets/Buttons/AllIn1.png" id="4_0akr6"]
+[ext_resource type="Texture2D" uid="uid://ba6ioohhlixqq" path="res://Assets/Objects/Coin.png" id="4_opqd1"]
+[ext_resource type="Texture2D" uid="uid://cobtim2amvgx8" path="res://Assets/Buttons/AllIn3.png" id="5_u2nc6"]
+[ext_resource type="Script" uid="uid://de2n58hefitct" path="res://scripts/sfx.gd" id="6_dke22"]
+[ext_resource type="Texture2D" uid="uid://b37i38lgwpnx2" path="res://Assets/Buttons/AllIn2.png" id="6_vs87s"]
+[ext_resource type="Texture2D" uid="uid://x6ijp8m8acm0" path="res://Assets/BG/HUDBase.png" id="6_xyj84"]
+[ext_resource type="Texture2D" uid="uid://b7eakmey0ejhb" path="res://Assets/BG/BackgroundBricksLowSat.png" id="7_gips2"]
+[ext_resource type="Texture2D" uid="uid://cgegtomymfef2" path="res://Assets/Buttons/Normal/Options1.png" id="7_sv6t6"]
+[ext_resource type="Script" uid="uid://cqduu0yel1ydu" path="res://scripts/vfx.gd" id="8_faw0r"]
+[ext_resource type="Texture2D" uid="uid://20taf2tgaido" path="res://Assets/Buttons/Pressed/Options2.png" id="8_witbp"]
+[ext_resource type="Texture2D" uid="uid://ccvwk51nio13g" path="res://Assets/Buttons/Normal/Shop1.png" id="8_wsd7d"]
+[ext_resource type="Script" uid="uid://dlss617433kic" path="res://scripts/score_changes_container.gd" id="9_2eouu"]
+[ext_resource type="Texture2D" uid="uid://c2mk65odi8y21" path="res://Assets/Buttons/Pressed/Shop2.png" id="9_iw3v5"]
+[ext_resource type="Script" uid="uid://dbkh6kvymi1w6" path="res://scripts/options.gd" id="9_kflc5"]
+[ext_resource type="AudioStream" uid="uid://cxyynmavv1l28" path="res://SFX/kleiner win (2).wav" id="9_p6oy6"]
+[ext_resource type="AudioStream" uid="uid://bposv04wpk88d" path="res://SFX/win bigger.wav" id="9_rccsh"]
+[ext_resource type="AudioStream" uid="uid://baexjw6qpwiaf" path="res://SFX/Hallelujah Sound.wav" id="11_ax7ne"]
+[ext_resource type="AudioStream" uid="uid://by0kns1l80xep" path="res://SFX/spinning wheel.wav" id="13_opqd1"]
+[ext_resource type="AudioStream" uid="uid://bqxysk4aithgq" path="res://SFX/cough.wav" id="14_xyj84"]
+[ext_resource type="AudioStream" uid="uid://dr75ua1o1n7on" path="res://SFX/CoinOutput.wav" id="15_gips2"]
+[ext_resource type="AudioStream" uid="uid://i2pfovxladlp" path="res://SFX/loose sound.wav" id="18_iw3v5"]
+[ext_resource type="AudioStream" uid="uid://bky6cw2s58fke" path="res://SFX/Game music.wav" id="18_wsd7d"]
+[ext_resource type="Script" uid="uid://bhefbbsmbjlhj" path="res://scripts/music.gd" id="19_iw3v5"]
+[ext_resource type="AudioStream" uid="uid://d1hoddyseylph" path="res://SFX/freesound_gamestudio-click-1-384917.mp3" id="23_4no8g"]
+[ext_resource type="AudioStream" uid="uid://cp1o10s6k6hv1" path="res://SFX/LevelVLElvle.wav" id="24_itu0t"]
+[ext_resource type="AudioStream" uid="uid://cxqmty2qt3g0w" path="res://SFX/Ode to the Jackpot.wav" id="24_witbp"]
+[ext_resource type="AudioStream" uid="uid://bv41e6il67rrc" path="res://SFX/Big Win.wav" id="25_kflc5"]
+
+[sub_resource type="Theme" id="Theme_iw3v5"]
+SpinBox/colors/down_disabled_icon_modulate = Color(0.8745098, 0.8745098, 0.8745098, 0)
+SpinBox/colors/down_hover_icon_modulate = Color(0.9490196, 0.9490196, 0.9490196, 0)
+SpinBox/colors/down_icon_modulate = Color(0.8745098, 0.8745098, 0.8745098, 0)
+SpinBox/colors/down_pressed_icon_modulate = Color(0.9490196, 0.9490196, 0.9490196, 0)
+SpinBox/colors/up_disabled_icon_modulate = Color(0.8745098, 0.8745098, 0.8745098, 0)
+SpinBox/colors/up_hover_icon_modulate = Color(0.9490196, 0.9490196, 0.9490196, 0)
+SpinBox/colors/up_icon_modulate = Color(0.8745098, 0.8745098, 0.8745098, 0)
+SpinBox/colors/up_pressed_icon_modulate = Color(0.9490196, 0.9490196, 0.9490196, 0)
+SpinBox/constants/buttons_width = 48
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_44xle"]
+
+[sub_resource type="Gradient" id="Gradient_wsd7d"]
+offsets = PackedFloat32Array(0, 0.37951806, 0.75301206, 1)
+colors = PackedColorArray(1, 0, 0, 1, 1, 1, 0, 1, 0, 1, 0, 1, 0, 0, 1, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_rccsh"]
+gradient = SubResource("Gradient_wsd7d")
+width = 1
+height = 564
+fill_to = Vector2(1, 0.1965812)
+repeat = 2
+
+[node name="Level" type="Node2D" unique_id=1836520781]
+script = ExtResource("1_c31k3")
+
+[node name="ScoreStuff" type="Control" parent="." unique_id=140567331]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 562.0
+offset_top = 127.0
+offset_right = 629.0
+offset_bottom = 127.0
+
+[node name="ScoreChangesContainer" type="VBoxContainer" parent="ScoreStuff" unique_id=1758446564]
+layout_mode = 0
+offset_top = -30.0
+offset_right = 67.0
+offset_bottom = -30.0
+offset_transform_pivot = Vector2(0.79, 0)
+offset_transform_pivot_ratio = Vector2(1.49, 0.5)
+theme_override_constants/separation = 30
+script = ExtResource("9_2eouu")
+
+[node name="Score" type="Label" parent="ScoreStuff" unique_id=850498406]
+layout_mode = 0
+offset_left = -30.0
+offset_top = -68.0
+offset_right = 37.0
+offset_bottom = -52.0
+scale = Vector2(2.06, 2.06)
+theme_override_fonts/font = ExtResource("2_qifjx")
+text = "Coins: 10"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Input" type="Control" parent="." unique_id=914648545]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Bet" type="SpinBox" parent="Input" unique_id=541696654]
+layout_mode = 0
+offset_left = 119.0
+offset_top = 160.0
+offset_right = 420.0
+offset_bottom = 240.0
+theme = SubResource("Theme_iw3v5")
+theme_override_styles/field_and_buttons_separator = SubResource("StyleBoxEmpty_44xle")
+max_value = 9.223203685477581e+16
+
+[node name="Start" type="TextureButton" parent="Input" unique_id=1754741573]
+layout_mode = 0
+offset_left = 291.0
+offset_top = 311.0
+offset_right = 421.0
+offset_bottom = 430.0
+
+[node name="AllIn" type="TextureButton" parent="Input" unique_id=1035907945]
+layout_mode = 0
+offset_left = 98.0
+offset_top = 280.00003
+offset_right = 130.0
+offset_bottom = 312.00003
+scale = Vector2(5.5, 5.5)
+texture_normal = ExtResource("4_0akr6")
+texture_pressed = ExtResource("5_u2nc6")
+texture_hover = ExtResource("6_vs87s")
+
+[node name="Options" type="TextureButton" parent="Input" unique_id=2100336404]
+layout_mode = 0
+offset_left = 1070.0
+offset_right = 1102.0
+offset_bottom = 32.0
+scale = Vector2(2.5, 2.5)
+size_flags_horizontal = 4
+texture_normal = ExtResource("7_sv6t6")
+texture_pressed = ExtResource("8_witbp")
+script = ExtResource("9_kflc5")
+
+[node name="Visuals" type="Node2D" parent="." unique_id=1048722042]
+position = Vector2(317, 325.5)
+scale = Vector2(0.97846156, 0.97740966)
+
+[node name="CoinEffect" type="CPUParticles2D" parent="Visuals" unique_id=2132418173]
+z_index = 101
+position = Vector2(262.6573, -344.27734)
+scale = Vector2(1.0220126, 1.0231125)
+emitting = false
+texture = ExtResource("4_opqd1")
+lifetime = 3.3099999999999996
+one_shot = true
+speed_scale = 2.0
+emission_shape = 3
+emission_rect_extents = Vector2(563.035, 10.75)
+scale_amount_min = 2.5
+scale_amount_max = 2.5
+
+[node name="coin_output" type="CPUParticles2D" parent="Visuals" unique_id=1987583935]
+position = Vector2(-48.034595, 208.20341)
+emitting = false
+amount = 136
+texture = ExtResource("4_opqd1")
+lifetime = 0.38
+one_shot = true
+speed_scale = 0.6
+randomness = 0.1
+emission_shape = 3
+emission_rect_extents = Vector2(131.69, 3.125)
+scale_amount_min = 2.0
+scale_amount_max = 2.0
+
+[node name="VFX" type="CanvasLayer" parent="Visuals" unique_id=88723182]
+script = ExtResource("8_faw0r")
+
+[node name="BigWin" type="TextureRect" parent="Visuals/VFX" unique_id=1072457040]
+self_modulate = Color(1, 1, 1, 0)
+offset_top = -3.0
+offset_right = 1150.0
+offset_bottom = 640.0
+mouse_filter = 2
+texture = SubResource("GradientTexture2D_rccsh")
+metadata/_edit_lock_ = true
+
+[node name="BG" type="Node2D" parent="Visuals" unique_id=1143237083]
+
+[node name="HUD" type="Sprite2D" parent="Visuals/BG" unique_id=220807667]
+z_index = -831
+position = Vector2(263.63455, -5.561798)
+scale = Vector2(10.2209015, 10.229084)
+texture = ExtResource("6_xyj84")
+metadata/_edit_lock_ = true
+
+[node name="Bg" type="Sprite2D" parent="Visuals/BG" unique_id=1228949351]
+z_index = -1875
+position = Vector2(263.63455, -5.561798)
+scale = Vector2(10.2209015, 10.229084)
+texture = ExtResource("7_gips2")
+metadata/_edit_lock_ = true
+
+[node name="ShopButton" type="TextureButton" parent="." unique_id=436864484]
+offset_left = 1013.0
+offset_top = 493.0
+offset_right = 1045.0
+offset_bottom = 525.0
+scale = Vector2(4.455, 4.455)
+texture_normal = ExtResource("8_wsd7d")
+texture_pressed = ExtResource("9_iw3v5")
+
+[node name="SFX" type="Node2D" parent="." unique_id=1945932904]
+script = ExtResource("6_dke22")
+
+[node name="SmallWin" type="AudioStreamPlayer" parent="SFX" unique_id=810040526]
+stream = ExtResource("9_p6oy6")
+
+[node name="MediumWin" type="AudioStreamPlayer" parent="SFX" unique_id=249851085]
+stream = ExtResource("9_rccsh")
+
+[node name="GoodSound" type="AudioStreamPlayer" parent="SFX" unique_id=335430813]
+stream = ExtResource("11_ax7ne")
+
+[node name="WheelSpin" type="AudioStreamPlayer" parent="SFX" unique_id=1699579271]
+stream = ExtResource("13_opqd1")
+
+[node name="cough" type="AudioStreamPlayer" parent="SFX" unique_id=1033236778]
+stream = ExtResource("14_xyj84")
+
+[node name="CoinOutput" type="AudioStreamPlayer" parent="SFX" unique_id=1209884323]
+stream = ExtResource("15_gips2")
+
+[node name="Click" type="AudioStreamPlayer" parent="SFX" unique_id=1025614509]
+stream = ExtResource("23_4no8g")
+
+[node name="Lose" type="AudioStreamPlayer" parent="SFX" unique_id=285366001]
+stream = ExtResource("18_iw3v5")
+volume_db = -3.649
+
+[node name="LevelUp" type="AudioStreamPlayer" parent="SFX" unique_id=293717523]
+stream = ExtResource("24_itu0t")
+
+[node name="Jackpot" type="AudioStreamPlayer" parent="SFX" unique_id=581863898]
+stream = ExtResource("24_witbp")
+
+[node name="BigWin" type="AudioStreamPlayer" parent="SFX" unique_id=2119290467]
+stream = ExtResource("25_kflc5")
+
+[node name="LevelStuff" type="Control" parent="." unique_id=1042184196]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 562.0
+offset_top = 127.0
+offset_right = 602.0
+offset_bottom = 167.0
+
+[node name="Levelup" type="Button" parent="LevelStuff" unique_id=1124476435]
+layout_mode = 0
+offset_left = -562.0
+offset_top = -127.0
+offset_right = -434.0
+offset_bottom = -95.0
+theme_override_fonts/font = ExtResource("2_qifjx")
+text = "level up
+"
+
+[node name="LevelDisplay" type="Label" parent="LevelStuff" unique_id=1972613970]
+layout_mode = 0
+offset_left = -433.0
+offset_top = -123.0
+offset_right = -366.0
+offset_bottom = -107.0
+scale = Vector2(2.21, 2.21)
+theme_override_fonts/font = ExtResource("2_qifjx")
+text = "Level: 0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Music" type="AudioStreamPlayer" parent="." unique_id=1327836104]
+stream = ExtResource("18_wsd7d")
+autoplay = true
+script = ExtResource("19_iw3v5")
+
+[node name="SlotMachine" type="Node2D" parent="." unique_id=582036859]
+
+[connection signal="value_changed" from="Input/Bet" to="." method="_on_bet_value_changed"]
+[connection signal="pressed" from="Input/Start" to="." method="_on_texture_button_pressed"]
+[connection signal="pressed" from="Input/AllIn" to="." method="_on_all_in_pressed"]
+[connection signal="pressed" from="Input/Options" to="Input/Options" method="_on_pressed"]
+[connection signal="ready" from="Visuals/BG/Bg" to="." method="_on_bg_ready"]
+[connection signal="pressed" from="ShopButton" to="." method="_on_shop_button_pressed"]
+[connection signal="finished" from="SFX/Click" to="." method="_on_click_finished"]
+[connection signal="pressed" from="LevelStuff/Levelup" to="." method="_on_levelup_pressed"]
+[connection signal="finished" from="Music" to="Music" method="_on_finished"]

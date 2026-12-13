@@ -1,0 +1,106 @@
+[gd_scene format=3 uid="uid://cx0dvn3uws6cc"]
+
+[ext_resource type="Script" uid="uid://4he77comhe5f" path="res://scripts/settings.gd" id="1_5p8wc"]
+[ext_resource type="FontFile" uid="uid://dvhypodjwhdr5" path="res://Assets/Minecraft.ttf" id="2_r6d6q"]
+[ext_resource type="Texture2D" uid="uid://cgegtomymfef2" path="res://Assets/Buttons/Normal/Options1.png" id="3_gis3k"]
+[ext_resource type="Texture2D" uid="uid://20taf2tgaido" path="res://Assets/Buttons/Pressed/Options2.png" id="4_83j8s"]
+[ext_resource type="AudioStream" uid="uid://d1hoddyseylph" path="res://SFX/freesound_gamestudio-click-1-384917.mp3" id="4_f4mfi"]
+[ext_resource type="Script" uid="uid://ce371s2erexf7" path="res://scripts/bg.gd" id="6_gjs24"]
+
+[sub_resource type="Gradient" id="Gradient_am25x"]
+offsets = PackedFloat32Array(0, 0.37951806, 0.75301206, 1)
+colors = PackedColorArray(0.8784314, 0, 0, 1, 1, 1, 0, 1, 0, 1, 0, 1, 0, 0, 1, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_4ppmf"]
+gradient = SubResource("Gradient_am25x")
+width = 1
+height = 564
+fill_to = Vector2(1, 0.1965812)
+repeat = 2
+
+[node name="Settings" type="Control" unique_id=1200372542]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 107.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_5p8wc")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1263952017]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 93.0
+offset_top = 21.0
+offset_right = -125.0
+offset_bottom = -336.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer" unique_id=540024113]
+layout_mode = 2
+
+[node name="VolumeLabel" type="Label" parent="MarginContainer/VBoxContainer" unique_id=1454655409]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_r6d6q")
+text = "Volume"
+
+[node name="Volume" type="HSlider" parent="MarginContainer/VBoxContainer" unique_id=1907600145]
+layout_mode = 2
+min_value = -50.0
+max_value = 30.0
+
+[node name="MuteLabel" type="Label" parent="MarginContainer/VBoxContainer" unique_id=2069591087]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_r6d6q")
+text = "Mute"
+
+[node name="Mute" type="CheckBox" parent="MarginContainer/VBoxContainer" unique_id=900111189]
+layout_mode = 2
+
+[node name="Mode" type="Label" parent="MarginContainer/VBoxContainer" unique_id=241534205]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_r6d6q")
+text = "Mode"
+
+[node name="OptionButton" type="OptionButton" parent="MarginContainer/VBoxContainer" unique_id=508938945]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_r6d6q")
+selected = 0
+item_count = 2
+popup/item_0/text = "Full Screen"
+popup/item_0/id = 0
+popup/item_1/text = "Windowed"
+popup/item_1/id = 1
+
+[node name="Home" type="TextureButton" parent="." unique_id=770897479]
+layout_mode = 0
+offset_left = 2.0
+offset_top = -105.0
+offset_right = 34.0
+offset_bottom = -73.0
+scale = Vector2(2.805, 2.805)
+texture_normal = ExtResource("3_gis3k")
+texture_pressed = ExtResource("4_83j8s")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=196575422]
+stream = ExtResource("4_f4mfi")
+
+[node name="BG" type="TextureRect" parent="." unique_id=1162064147]
+z_index = -224
+layout_mode = 0
+offset_top = -107.0
+offset_right = 1150.0
+offset_bottom = 536.0
+mouse_filter = 2
+texture = SubResource("GradientTexture2D_4ppmf")
+script = ExtResource("6_gjs24")
+metadata/_edit_lock_ = true
+
+[connection signal="value_changed" from="MarginContainer/VBoxContainer/Volume" to="." method="_on_volume_value_changed"]
+[connection signal="toggled" from="MarginContainer/VBoxContainer/Mute" to="." method="_on_mute_toggled"]
+[connection signal="item_selected" from="MarginContainer/VBoxContainer/OptionButton" to="." method="_on_option_button_item_selected"]
+[connection signal="pressed" from="Home" to="." method="_on_home_pressed"]

@@ -1,0 +1,54 @@
+[gd_scene format=3 uid="uid://cm2vlw70kcty1"]
+
+[ext_resource type="Script" uid="uid://de6ptahm0rt6v" path="res://scripts/credits.gd" id="1_0bpdh"]
+[ext_resource type="FontFile" uid="uid://dvhypodjwhdr5" path="res://Assets/Minecraft.ttf" id="2_2ckv8"]
+[ext_resource type="Script" uid="uid://ce371s2erexf7" path="res://scripts/bg.gd" id="3_0ctdu"]
+
+[sub_resource type="Gradient" id="Gradient_faw0r"]
+offsets = PackedFloat32Array(0, 0.37951806, 0.75301206, 1)
+colors = PackedColorArray(0.8784314, 0, 0, 1, 1, 1, 0, 1, 0, 1, 0, 1, 0, 0, 1, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_2fbfq"]
+gradient = SubResource("Gradient_faw0r")
+width = 1
+height = 564
+fill_to = Vector2(1, 0.1965812)
+repeat = 2
+
+[node name="Credits" type="Node2D" unique_id=2054140052]
+script = ExtResource("1_0bpdh")
+
+[node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=844397229]
+offset_left = 75.0
+offset_top = 53.0
+offset_right = 1085.0
+offset_bottom = 475.0
+theme_override_fonts/normal_font = ExtResource("2_2ckv8")
+text = "
+Art: https://www.tiktok.com/@jackace_tf2
+sound design: https://www.youtube.com/channel/UCwYl94R51cJDsIv-RErAtuw
+
+
+Tooltips : https://www.youtube.com/watch?v=6OyPgL2Elpw
+
+
+
+Payout coin sounds: Floraphonic - on Pixabay
+Start click: matthewvakaliuk73627 - on Pixabay
+Menu click: freesound_gamestudio - on Pixabay
+Spinning Wheel Sound: freesound_community - on Pixabay
+Jackpot Sound: freesound_community - on Pixabay
+
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------All these sounds are just a foundation for the sounds used in the game. The final, used sounds, are all made by Music Soup
+
+"
+
+[node name="BG" type="TextureRect" parent="." unique_id=1073154207]
+z_index = -224
+offset_top = -3.0
+offset_right = 1150.0
+offset_bottom = 640.0
+mouse_filter = 2
+texture = SubResource("GradientTexture2D_2fbfq")
+script = ExtResource("3_0ctdu")
+metadata/_edit_lock_ = true

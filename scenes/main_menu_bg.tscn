@@ -1,0 +1,197 @@
+[gd_scene format=3 uid="uid://2esfys3pqf5n"]
+
+[ext_resource type="Texture2D" uid="uid://cftwtvqgm5puv" path="res://Placeholders/Sprite-0001.png" id="1_5m3ep"]
+[ext_resource type="Texture2D" uid="uid://boygaa4kcqory" path="res://Placeholders/Gamble0002.png" id="2_jfrpv"]
+
+[sub_resource type="Gradient" id="Gradient_jfrpv"]
+colors = PackedColorArray(0, 0.1882353, 1, 1, 0, 0.70980394, 1, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_vqmsv"]
+gradient = SubResource("Gradient_jfrpv")
+fill = 1
+fill_from = Vector2(-1.69, 0)
+fill_to = Vector2(1.665, 0)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_56gxn"]
+atlas = ExtResource("1_5m3ep")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_b3sdx"]
+atlas = ExtResource("1_5m3ep")
+region = Rect2(64, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_khlhp"]
+atlas = ExtResource("1_5m3ep")
+region = Rect2(128, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_frg5c"]
+atlas = ExtResource("1_5m3ep")
+region = Rect2(192, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xtvef"]
+atlas = ExtResource("1_5m3ep")
+region = Rect2(256, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8fbbd"]
+atlas = ExtResource("1_5m3ep")
+region = Rect2(320, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_eq6bt"]
+atlas = ExtResource("1_5m3ep")
+region = Rect2(384, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ly2cv"]
+atlas = ExtResource("1_5m3ep")
+region = Rect2(448, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6d7si"]
+atlas = ExtResource("2_jfrpv")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_g66l7"]
+atlas = ExtResource("2_jfrpv")
+region = Rect2(64, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0tcdk"]
+atlas = ExtResource("2_jfrpv")
+region = Rect2(128, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_c8d4y"]
+atlas = ExtResource("2_jfrpv")
+region = Rect2(192, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_squgt"]
+atlas = ExtResource("2_jfrpv")
+region = Rect2(256, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hj861"]
+atlas = ExtResource("2_jfrpv")
+region = Rect2(320, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_42qj2"]
+atlas = ExtResource("2_jfrpv")
+region = Rect2(384, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3aj7q"]
+atlas = ExtResource("2_jfrpv")
+region = Rect2(448, 0, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_pg3bn"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_56gxn")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_b3sdx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_khlhp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_frg5c")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xtvef")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8fbbd")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_eq6bt")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ly2cv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6d7si")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_g66l7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0tcdk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_c8d4y")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_squgt")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hj861")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_42qj2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3aj7q")
+}],
+"loop": 1,
+"name": &"new_animation",
+"speed": 5.0
+}]
+
+[node name="MainMenuBG" type="Node2D" unique_id=1069610191]
+
+[node name="Parallax2D" type="Parallax2D" parent="." unique_id=801426014]
+
+[node name="TextureRect" type="TextureRect" parent="Parallax2D" unique_id=1397226310]
+offset_right = 1151.0
+offset_bottom = 640.0
+texture = SubResource("GradientTexture2D_vqmsv")
+
+[node name="Parallax2D2" type="Parallax2D" parent="." unique_id=2036470822]
+repeat_size = Vector2(1150, 640)
+autoscroll = Vector2(10.19, 0)
+repeat_times = 2
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Parallax2D2" unique_id=1030661080]
+position = Vector2(1001, 506)
+scale = Vector2(5.09375, 5.421875)
+sprite_frames = SubResource("SpriteFrames_pg3bn")
+animation = &"new_animation"
+autoplay = "new_animation"
+speed_scale = 2.18
+
+[node name="Parallax2D3" type="Parallax2D" parent="." unique_id=1793319643]
+repeat_size = Vector2(1150, 640)
+autoscroll = Vector2(7.855, 0)
+repeat_times = 2
+ignore_camera_scroll = true
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Parallax2D3" unique_id=1282301082]
+position = Vector2(224, 180.00002)
+scale = Vector2(5.09375, 5.421875)
+sprite_frames = SubResource("SpriteFrames_pg3bn")
+animation = &"new_animation"
+autoplay = "new_animation"
+speed_scale = 2.545
+
+[node name="Parallax2D4" type="Parallax2D" parent="." unique_id=1840541683]
+repeat_size = Vector2(1150, 640)
+autoscroll = Vector2(8.18, 0)
+repeat_times = 2
+ignore_camera_scroll = true
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Parallax2D4" unique_id=716450908]
+position = Vector2(456.00003, 470.00003)
+scale = Vector2(5.09375, 5.421875)
+sprite_frames = SubResource("SpriteFrames_pg3bn")
+animation = &"new_animation"
+autoplay = "new_animation"
+speed_scale = 1.765
+
+[node name="Parallax2D5" type="Parallax2D" parent="." unique_id=1162604813]
+repeat_size = Vector2(1150, 640)
+autoscroll = Vector2(15.99, 0)
+repeat_times = 2
+ignore_camera_scroll = true
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Parallax2D5" unique_id=422409394]
+position = Vector2(915.00006, 219.00003)
+scale = Vector2(5.09375, 5.421875)
+sprite_frames = SubResource("SpriteFrames_pg3bn")
+animation = &"new_animation"
+autoplay = "new_animation"
+speed_scale = 3.33

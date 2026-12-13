@@ -1,0 +1,120 @@
+[gd_scene format=3 uid="uid://cbgwdwk7prwd3"]
+
+[ext_resource type="Script" uid="uid://cdjq5e02wd5h5" path="res://scripts/main_menu.gd" id="1_ekxnf"]
+[ext_resource type="FontFile" uid="uid://dvhypodjwhdr5" path="res://Assets/Minecraft.ttf" id="3_bqqt6"]
+[ext_resource type="AudioStream" uid="uid://bg24d1scvyurh" path="res://Music/Main Menu (1).wav" id="4_rtw2f"]
+[ext_resource type="Script" uid="uid://buiufifc6m57t" path="res://scenes/parallax_2d.gd" id="6_5pajh"]
+[ext_resource type="AudioStream" uid="uid://d1hoddyseylph" path="res://SFX/freesound_gamestudio-click-1-384917.mp3" id="7_oa1go"]
+[ext_resource type="Script" uid="uid://ce371s2erexf7" path="res://scripts/bg.gd" id="7_tbmy8"]
+[ext_resource type="Texture2D" uid="uid://x231g3l18s7e" path="res://Assets/Buttons/Normal/Start1.png" id="8_flqon"]
+[ext_resource type="Texture2D" uid="uid://oaxvqnmilqlw" path="res://Assets/BG/Title.png" id="8_tbmy8"]
+[ext_resource type="Texture2D" uid="uid://b41t6j6cqm36n" path="res://Assets/Buttons/Pressed/Start2.png" id="9_rcqid"]
+[ext_resource type="Texture2D" uid="uid://cgegtomymfef2" path="res://Assets/Buttons/Normal/Options1.png" id="10_1ajci"]
+[ext_resource type="Texture2D" uid="uid://dcixu3obvkh7r" path="res://Assets/Buttons/Normal/Quit1.png" id="10_7b55j"]
+[ext_resource type="Texture2D" uid="uid://b7ec0pc1j0txs" path="res://Assets/Buttons/Pressed/Quit2.png" id="11_5pajh"]
+[ext_resource type="Texture2D" uid="uid://20taf2tgaido" path="res://Assets/Buttons/Pressed/Options2.png" id="11_7b55j"]
+[ext_resource type="Script" uid="uid://dbkh6kvymi1w6" path="res://scripts/options.gd" id="14_5pajh"]
+[ext_resource type="Texture2D" uid="uid://bvou5qvoyibpy" path="res://Assets/Buttons/Normal/Credits1.png" id="14_j7ex8"]
+[ext_resource type="Texture2D" uid="uid://cw4ortbkda0pt" path="res://Assets/Buttons/Pressed/Credits2.png" id="15_a8gd2"]
+
+[sub_resource type="Gradient" id="Gradient_faw0r"]
+offsets = PackedFloat32Array(0, 0.37951806, 0.75301206, 1)
+colors = PackedColorArray(0.8784314, 0, 0, 1, 1, 1, 0, 1, 0, 1, 0, 1, 0, 0, 1, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_jk1qb"]
+gradient = SubResource("Gradient_faw0r")
+width = 1
+height = 564
+fill_to = Vector2(1, 0.1965812)
+repeat = 2
+
+[node name="MainMenu" type="Node2D" unique_id=1730505211]
+script = ExtResource("1_ekxnf")
+
+[node name="FunText" type="Label" parent="." unique_id=16074524]
+offset_left = 683.0
+offset_top = 210.0
+offset_right = 1008.5539
+offset_bottom = 285.44543
+rotation = -0.2635447
+theme_override_fonts/font = ExtResource("3_bqqt6")
+text = "asdada"
+horizontal_alignment = 1
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1802615820]
+stream = ExtResource("4_rtw2f")
+volume_db = -2.456
+autoplay = true
+
+[node name="Click" type="AudioStreamPlayer" parent="." unique_id=1096504358]
+stream = ExtResource("7_oa1go")
+
+[node name="Background" type="Node2D" parent="." unique_id=87429196]
+
+[node name="BG" type="TextureRect" parent="Background" unique_id=1687772686]
+z_index = -224
+offset_top = -3.0
+offset_right = 1150.0
+offset_bottom = 640.0
+mouse_filter = 2
+texture = SubResource("GradientTexture2D_jk1qb")
+script = ExtResource("7_tbmy8")
+metadata/_edit_lock_ = true
+
+[node name="Parallax2D" type="Parallax2D" parent="Background" unique_id=94580165]
+z_index = -12
+repeat_size = Vector2(816.93, 583.59)
+autoscroll = Vector2(31.64, 11.67)
+repeat_times = 4
+script = ExtResource("6_5pajh")
+
+[node name="Title" type="Sprite2D" parent="Background" unique_id=267300315]
+position = Vector2(575, 94)
+scale = Vector2(5.36, 5.36)
+texture = ExtResource("8_tbmy8")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=661049873]
+offset_left = 450.0
+offset_top = 177.0
+offset_right = 514.0002
+offset_bottom = 269.74506
+scale = Vector2(4, 4)
+theme_override_constants/separation = 10
+
+[node name="Level" type="TextureButton" parent="VBoxContainer" unique_id=72955616]
+layout_mode = 2
+texture_normal = ExtResource("8_flqon")
+texture_pressed = ExtResource("9_rcqid")
+
+[node name="Quit" type="TextureButton" parent="VBoxContainer" unique_id=1884037094]
+layout_mode = 2
+texture_normal = ExtResource("10_7b55j")
+texture_pressed = ExtResource("11_5pajh")
+
+[node name="Options" type="TextureButton" parent="." unique_id=718706124]
+offset_left = 888.00006
+offset_top = 530.00006
+offset_right = 920.00006
+offset_bottom = 562.00006
+scale = Vector2(3.5, 3.5)
+size_flags_horizontal = 4
+texture_normal = ExtResource("10_1ajci")
+texture_pressed = ExtResource("11_7b55j")
+script = ExtResource("14_5pajh")
+
+[node name="Credits" type="TextureButton" parent="." unique_id=1649764909]
+offset_left = 1020.9999
+offset_top = 529.99994
+offset_right = 1052.9999
+offset_bottom = 561.99994
+scale = Vector2(3.5, 3.5)
+size_flags_horizontal = 4
+texture_normal = ExtResource("14_j7ex8")
+texture_pressed = ExtResource("15_a8gd2")
+
+[connection signal="ready" from="." to="." method="_on_ready"]
+[connection signal="finished" from="Click" to="." method="_on_click_finished"]
+[connection signal="pressed" from="VBoxContainer/Level" to="." method="_on_texture_button_pressed"]
+[connection signal="pressed" from="VBoxContainer/Quit" to="." method="_on_quit_pressed"]
+[connection signal="pressed" from="Options" to="Options" method="_on_pressed"]
+[connection signal="pressed" from="Credits" to="." method="_on_credits_pressed"]
