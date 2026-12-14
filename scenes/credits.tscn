@@ -3,10 +3,12 @@
 [ext_resource type="Script" uid="uid://de6ptahm0rt6v" path="res://scripts/credits.gd" id="1_0bpdh"]
 [ext_resource type="FontFile" uid="uid://dvhypodjwhdr5" path="res://Assets/Minecraft.ttf" id="2_2ckv8"]
 [ext_resource type="Script" uid="uid://ce371s2erexf7" path="res://scripts/bg.gd" id="3_0ctdu"]
+[ext_resource type="Texture2D" uid="uid://bvou5qvoyibpy" path="res://Assets/Buttons/Normal/Credits1.png" id="4_8gwij"]
+[ext_resource type="Texture2D" uid="uid://cw4ortbkda0pt" path="res://Assets/Buttons/Pressed/Credits2.png" id="5_mah5v"]
 
 [sub_resource type="Gradient" id="Gradient_faw0r"]
-offsets = PackedFloat32Array(0, 0.37951806, 0.75301206, 1)
-colors = PackedColorArray(0.8784314, 0, 0, 1, 1, 1, 0, 1, 0, 1, 0, 1, 0, 0, 1, 1)
+offsets = PackedFloat32Array(0, 0.39306358, 0.75301206, 1)
+colors = PackedColorArray(0, 0.32764703, 0.67235297, 1, 2.3102762e-06, 0.96863943, 0.7613305, 1, 0, 0.29411766, 0.6784314, 1, 0, 0, 1, 1)
 
 [sub_resource type="GradientTexture2D" id="GradientTexture2D_2fbfq"]
 gradient = SubResource("Gradient_faw0r")
@@ -52,3 +54,13 @@ mouse_filter = 2
 texture = SubResource("GradientTexture2D_2fbfq")
 script = ExtResource("3_0ctdu")
 metadata/_edit_lock_ = true
+
+[node name="Home" type="TextureButton" parent="." unique_id=36847185]
+offset_top = 557.0
+offset_right = 31.999996
+offset_bottom = 589.0
+scale = Vector2(2.805, 2.805)
+texture_normal = ExtResource("4_8gwij")
+texture_pressed = ExtResource("5_mah5v")
+
+[connection signal="pressed" from="Home" to="." method="_on_home_pressed"]

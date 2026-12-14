@@ -86,6 +86,7 @@ func all_wins_fx():
 
 #big func
 func _process(delta: float) -> void:
+	
 	if bet_field.value > Globals.score:
 		bet_field.value = Globals.score
 	if score != Globals.score:

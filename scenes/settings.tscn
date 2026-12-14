@@ -7,12 +7,12 @@
 [ext_resource type="AudioStream" uid="uid://d1hoddyseylph" path="res://SFX/freesound_gamestudio-click-1-384917.mp3" id="4_f4mfi"]
 [ext_resource type="Script" uid="uid://ce371s2erexf7" path="res://scripts/bg.gd" id="6_gjs24"]
 
-[sub_resource type="Gradient" id="Gradient_am25x"]
-offsets = PackedFloat32Array(0, 0.37951806, 0.75301206, 1)
-colors = PackedColorArray(0.8784314, 0, 0, 1, 1, 1, 0, 1, 0, 1, 0, 1, 0, 0, 1, 1)
+[sub_resource type="Gradient" id="Gradient_faw0r"]
+offsets = PackedFloat32Array(0, 0.39306358, 0.75301206, 1)
+colors = PackedColorArray(0, 0.32764703, 0.67235297, 1, 2.3102762e-06, 0.96863943, 0.7613305, 1, 0, 0.29411766, 0.6784314, 1, 0, 0, 1, 1)
 
-[sub_resource type="GradientTexture2D" id="GradientTexture2D_4ppmf"]
-gradient = SubResource("Gradient_am25x")
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_gis3k"]
+gradient = SubResource("Gradient_faw0r")
 width = 1
 height = 564
 fill_to = Vector2(1, 0.1965812)
@@ -89,14 +89,15 @@ texture_pressed = ExtResource("4_83j8s")
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=196575422]
 stream = ExtResource("4_f4mfi")
 
-[node name="BG" type="TextureRect" parent="." unique_id=1162064147]
+[node name="BG" type="TextureRect" parent="." unique_id=2087510283]
 z_index = -224
 layout_mode = 0
+offset_left = -1.0
 offset_top = -107.0
-offset_right = 1150.0
+offset_right = 1149.0
 offset_bottom = 536.0
 mouse_filter = 2
-texture = SubResource("GradientTexture2D_4ppmf")
+texture = SubResource("GradientTexture2D_gis3k")
 script = ExtResource("6_gjs24")
 metadata/_edit_lock_ = true
 

@@ -25,6 +25,7 @@ EasyTooltips="*uid://b63gaqd3o87b0"
 
 window/size/viewport_width=1150
 window/size/viewport_height=640
+window/size/mode=3
 window/stretch/mode="canvas_items"
 
 [editor_plugins]
