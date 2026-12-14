@@ -4,7 +4,10 @@
 [ext_resource type="FontFile" uid="uid://dvhypodjwhdr5" path="res://Assets/Minecraft.ttf" id="2_qifjx"]
 [ext_resource type="Texture2D" uid="uid://cqow3vhrg5xd4" path="res://Assets/Buttons/AllIn1.png" id="4_0akr6"]
 [ext_resource type="Texture2D" uid="uid://ba6ioohhlixqq" path="res://Assets/Objects/Coin.png" id="4_opqd1"]
+[ext_resource type="Texture2D" uid="uid://cf68l3uowflm" path="res://Assets/Buttons/Pull1.png" id="4_p3doa"]
+[ext_resource type="Texture2D" uid="uid://bbba1bqg4u6i5" path="res://Assets/Buttons/Pull2.png" id="5_2sboe"]
 [ext_resource type="Texture2D" uid="uid://cobtim2amvgx8" path="res://Assets/Buttons/AllIn3.png" id="5_u2nc6"]
+[ext_resource type="Texture2D" uid="uid://dyacsnskay8cs" path="res://Assets/Buttons/Pull3.png" id="6_baq46"]
 [ext_resource type="Script" uid="uid://de2n58hefitct" path="res://scripts/sfx.gd" id="6_dke22"]
 [ext_resource type="Texture2D" uid="uid://b37i38lgwpnx2" path="res://Assets/Buttons/AllIn2.png" id="6_vs87s"]
 [ext_resource type="Texture2D" uid="uid://x6ijp8m8acm0" path="res://Assets/BG/HUDBase.png" id="6_xyj84"]
@@ -29,6 +32,8 @@
 [ext_resource type="AudioStream" uid="uid://cp1o10s6k6hv1" path="res://SFX/LevelVLElvle.wav" id="24_itu0t"]
 [ext_resource type="AudioStream" uid="uid://cxqmty2qt3g0w" path="res://SFX/Ode to the Jackpot.wav" id="24_witbp"]
 [ext_resource type="AudioStream" uid="uid://bv41e6il67rrc" path="res://SFX/Big Win.wav" id="25_kflc5"]
+[ext_resource type="Texture2D" uid="uid://h8rs83k7b06e" path="res://Assets/Buttons/Normal/levelup.png" id="31_baq46"]
+[ext_resource type="Texture2D" uid="uid://su7s5e2ddwmo" path="res://Assets/Buttons/Pressed/Levelup2.png" id="32_nbaxu"]
 
 [sub_resource type="Theme" id="Theme_iw3v5"]
 SpinBox/colors/down_disabled_icon_modulate = Color(0.8745098, 0.8745098, 0.8745098, 0)
@@ -77,10 +82,10 @@ script = ExtResource("9_2eouu")
 
 [node name="Score" type="Label" parent="ScoreStuff" unique_id=850498406]
 layout_mode = 0
-offset_left = -30.0
-offset_top = -68.0
-offset_right = 37.0
-offset_bottom = -52.0
+offset_left = -359.0
+offset_top = 127.0
+offset_right = -292.0
+offset_bottom = 143.0
 scale = Vector2(2.06, 2.06)
 theme_override_fonts/font = ExtResource("2_qifjx")
 text = "Coins: 10"
@@ -105,10 +110,14 @@ max_value = 9.223203685477581e+16
 
 [node name="Start" type="TextureButton" parent="Input" unique_id=1754741573]
 layout_mode = 0
-offset_left = 291.0
-offset_top = 311.0
-offset_right = 421.0
-offset_bottom = 430.0
+offset_left = 268.0
+offset_top = 280.0
+offset_right = 300.00003
+offset_bottom = 312.0
+scale = Vector2(5.5, 5.5)
+texture_normal = ExtResource("4_p3doa")
+texture_pressed = ExtResource("5_2sboe")
+texture_hover = ExtResource("6_baq46")
 
 [node name="AllIn" type="TextureButton" parent="Input" unique_id=1035907945]
 layout_mode = 0
@@ -246,22 +255,22 @@ offset_top = 127.0
 offset_right = 602.0
 offset_bottom = 167.0
 
-[node name="Levelup" type="Button" parent="LevelStuff" unique_id=1124476435]
+[node name="Levelup" type="TextureButton" parent="LevelStuff" unique_id=76265904]
 layout_mode = 0
 offset_left = -562.0
 offset_top = -127.0
-offset_right = -434.0
+offset_right = -498.0
 offset_bottom = -95.0
-theme_override_fonts/font = ExtResource("2_qifjx")
-text = "level up
-"
+scale = Vector2(1.895, 1.895)
+texture_normal = ExtResource("31_baq46")
+texture_pressed = ExtResource("32_nbaxu")
 
 [node name="LevelDisplay" type="Label" parent="LevelStuff" unique_id=1972613970]
 layout_mode = 0
-offset_left = -433.0
-offset_top = -123.0
-offset_right = -366.0
-offset_bottom = -107.0
+offset_left = -447.0
+offset_top = -126.0
+offset_right = -380.0
+offset_bottom = -110.0
 scale = Vector2(2.21, 2.21)
 theme_override_fonts/font = ExtResource("2_qifjx")
 text = "Level: 0"
