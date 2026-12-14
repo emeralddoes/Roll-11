@@ -1,6 +1,6 @@
 extends Node2D
 
-@onready var lose_sfx = [$cough, $Lose]
+@onready var lose_sfx = [$Lose]
 
 func play_all_wins():
 	$GoodSound.play()

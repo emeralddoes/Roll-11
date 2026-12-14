@@ -72,9 +72,10 @@ offset_bottom = 127.0
 
 [node name="ScoreChangesContainer" type="VBoxContainer" parent="ScoreStuff" unique_id=1758446564]
 layout_mode = 0
-offset_top = -30.0
-offset_right = 67.0
-offset_bottom = -30.0
+offset_left = 62.0
+offset_top = -3.0
+offset_right = 137.0
+offset_bottom = 14.0
 offset_transform_pivot = Vector2(0.79, 0)
 offset_transform_pivot_ratio = Vector2(1.49, 0.5)
 theme_override_constants/separation = 30
@@ -82,10 +83,10 @@ script = ExtResource("9_2eouu")
 
 [node name="Score" type="Label" parent="ScoreStuff" unique_id=850498406]
 layout_mode = 0
-offset_left = -359.0
-offset_top = 127.0
-offset_right = -292.0
-offset_bottom = 143.0
+offset_left = 2.0
+offset_top = -35.0
+offset_right = 69.0
+offset_bottom = -18.98058
 scale = Vector2(2.06, 2.06)
 theme_override_fonts/font = ExtResource("2_qifjx")
 text = "Coins: 10"
@@ -267,10 +268,10 @@ texture_pressed = ExtResource("32_nbaxu")
 
 [node name="LevelDisplay" type="Label" parent="LevelStuff" unique_id=1972613970]
 layout_mode = 0
-offset_left = -447.0
-offset_top = -126.0
-offset_right = -380.0
-offset_bottom = -110.0
+offset_left = -433.0
+offset_top = -123.0
+offset_right = -366.0
+offset_bottom = -107.0
 scale = Vector2(2.21, 2.21)
 theme_override_fonts/font = ExtResource("2_qifjx")
 text = "Level: 0"
